@@ -1,0 +1,77 @@
+{
+  "subreddits": [
+    {
+      "name": "freelance",
+      "posts": [
+        {
+          "id": "t1",
+          "title": "I hate manually updating invoice status in spreadsheets",
+          "selftext": "Every week I copy and paste data from email to Google Sheets and miss deadlines.",
+          "author": "founder_one",
+          "score": 124,
+          "permalink": "https://reddit.com/r/freelance/comments/t1",
+          "comments": [
+            {
+              "author": "reply_a",
+              "body": "Same pain. Manual copy paste is so frustrating and costs me hours.",
+              "score": 20
+            },
+            {
+              "author": "reply_b",
+              "body": "I'd pay for a lightweight tool that syncs invoices automatically.",
+              "score": 18
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "title": "Any tools for client follow-up?",
+          "selftext": "My current workaround is a spreadsheet and calendar reminders.",
+          "author": "founder_two",
+          "score": 76,
+          "permalink": "https://reddit.com/r/freelance/comments/t2",
+          "comments": [
+            {
+              "author": "reply_c",
+              "body": "I manually copy details between apps. It's annoying.",
+              "score": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "smallbusiness",
+      "posts": [
+        {
+          "id": "t3",
+          "title": "Spreadsheet chaos in operations",
+          "selftext": "We still copy and paste data manually and it causes errors.",
+          "author": "ops_owner",
+          "score": 91,
+          "permalink": "https://reddit.com/r/smallbusiness/comments/t3",
+          "comments": [
+            {
+              "author": "reply_d",
+              "body": "The process is broken and expensive in time.",
+              "score": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "depression",
+      "posts": [
+        {
+          "id": "t4",
+          "title": "sensitive example",
+          "selftext": "Should be blocked by default",
+          "author": "user_x",
+          "score": 5,
+          "comments": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Reddit Problem Finder"
+  short_description: "Mine Reddit pains into ranked opportunity briefs"
+  default_prompt: "Use $reddit-problem-finder to analyze Reddit fixtures and rank recurring SaaS problems."
+
+policy:
+  allow_implicit_invocation: true
